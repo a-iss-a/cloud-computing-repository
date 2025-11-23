@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net8.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/09dd8bbb-a900-4c22-974b-76b8ce04eacc/resourceGroups/AliIssa-RG/providers/Microsoft.Web/sites/AliIssa-WebApp"
+}

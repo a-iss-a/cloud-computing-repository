@@ -1,0 +1,2 @@
+C:\Users\admin\MyWebApp\bin\Debug\net8.0\MyWebApp.exe
+C:\Users\admin\MyWebApp\bin\Debug\net8.0\MyWebApp.dll
